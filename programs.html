@@ -1,0 +1,428 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Programs | TechBridge</title>
+  <meta name="description" content="Explore TechBridge's practical learning programs in Data Analytics and Web Development, and the skills you can build in each.">
+  <link rel="icon" href="images/techbridge-logo.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Sora:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <!-- ============ HEADER / NAVIGATION (same as homepage) ============ -->
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a href="index.html" class="brand" aria-label="TechBridge home">
+        <img src="images/techbridge-logo.png" alt="TechBridge logo" width="44" height="44">
+        <span class="brand-text">
+          <span class="brand-name">TechBridge</span>
+          <span class="brand-sub">by Baselink Services Limited</span>
+        </span>
+      </a>
+
+      <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="Toggle navigation menu">
+      <label for="nav-toggle" class="nav-toggle-label" aria-hidden="true">
+        <span></span>
+      </label>
+
+      <nav class="main-nav" aria-label="Main navigation">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="programs.html" class="active" aria-current="page">Programs</a></li>
+          <li><a href="index.html#internship">Internship</a></li>
+          <li><a href="index.html#why">Why Join</a></li>
+          <li><a href="index.html#community">Community</a></li>
+          <li><a href="index.html#contact">Contact</a></li>
+          <li><a href="#apply" class="btn btn-primary btn-sm">Apply Now</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- ============ PAGE HERO / PROGRAMS OVERVIEW ============ -->
+    <section class="page-hero">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <ol>
+            <li><a href="index.html">Home</a></li>
+            <li aria-current="page">Programs</li>
+          </ol>
+        </nav>
+
+        <p class="eyebrow eyebrow-light">TechBridge Programs</p>
+        <h1>Practical programs that turn learning into <span class="highlight">real skills</span></h1>
+        <p class="lead">
+          TechBridge programs are hands-on learning tracks. Instead of only studying theory, you
+          practise the skills that real data and web work needs, and build the confidence to apply them.
+        </p>
+
+        <!-- Quick-jump track picker -->
+        <div class="track-picker">
+          <a href="#data-analytics" class="track-pill track-pill-data">
+            <span class="track-pill-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="22" height="22"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>
+            </span>
+            <span>
+              <strong>Data Analytics</strong>
+              <small>Working with data and extracting insights</small>
+            </span>
+          </a>
+          <a href="#web-development" class="track-pill track-pill-web">
+            <span class="track-pill-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="22" height="22"><path d="M8 7l-5 5 5 5M16 7l5 5-5 5M14 4l-4 16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </span>
+            <span>
+              <strong>Web Development</strong>
+              <small>Designing and building websites and web applications</small>
+            </span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ WHAT THE PROGRAMS ARE DESIGNED TO ACHIEVE ============ -->
+    <section class="section" id="overview">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Programs overview</p>
+          <h2>What our programs are designed to achieve</h2>
+          <p>Both programs follow the same idea: learn a skill, then use it on practical work.</p>
+        </div>
+
+        <ul class="goal-grid">
+          <li class="goal-card">
+            <span class="goal-num" aria-hidden="true">01</span>
+            <h3>Learn by doing</h3>
+            <p>Every topic is practised hands-on, so you understand how it works in real tasks, not just on paper.</p>
+          </li>
+          <li class="goal-card">
+            <span class="goal-num" aria-hidden="true">02</span>
+            <h3>Build core skills</h3>
+            <p>Each track focuses on the main skills of its field, giving you a clear and solid foundation.</p>
+          </li>
+          <li class="goal-card">
+            <span class="goal-num" aria-hidden="true">03</span>
+            <h3>Prepare for real work</h3>
+            <p>Your learning connects to practical, project-based work through the TechBridge 30-Day Practical Internship.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ PROGRAM 01: DATA ANALYTICS ============ -->
+    <section class="section section-alt program-detail program-detail-data" id="data-analytics" aria-labelledby="da-title">
+      <div class="container program-detail-grid">
+        <div class="program-detail-intro">
+          <span class="program-label">Program 01</span>
+          <div class="program-detail-heading">
+            <span class="program-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="28" height="28"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>
+            </span>
+            <h2 id="da-title">Data Analytics</h2>
+          </div>
+          <p class="program-focus">Focus: working with data and extracting insights</p>
+          <p>
+            This program introduces you to practical data analysis. You learn how to take raw data,
+            clean and organise it, ask the right questions of it, and present what you find in a way
+            that helps people make better decisions.
+          </p>
+          <div class="program-actions">
+            <a href="https://forms.gle/8EbdSy5ttGfLZfjv5" class="btn btn-primary" target="_blank" rel="noopener noreferrer">
+              Apply for TechBridge Internship <span class="sr-only">(opens in a new tab)</span>
+            </a>
+            <a href="#compare" class="text-link">Compare programs <span aria-hidden="true">→</span></a>
+          </div>
+        </div>
+
+        <div class="skills">
+          <h3 class="skills-title">Skills you'll develop <span>Tap a skill to learn more</span></h3>
+          <div class="skill-list">
+            <details class="skill">
+              <summary>
+                <span class="skill-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="22" height="22"><path d="M3 4h18v16H3zM3 9h18M3 14h18M9 4v16M15 4v16" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+                </span>
+                Spreadsheet analysis
+              </summary>
+              <p>Organising, calculating and summarising data in spreadsheets, a common everyday tool for analysis.</p>
+            </details>
+            <details class="skill">
+              <summary>
+                <span class="skill-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="22" height="22"><path d="M4 5h16l-6 8v6l-4-2v-4z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+                </span>
+                Data cleaning
+              </summary>
+              <p>Finding and fixing errors, gaps and inconsistencies so the data you analyse can be trusted.</p>
+            </details>
+            <details class="skill">
+              <summary>
+                <span class="skill-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="22" height="22"><path d="M4 6c0-1.7 3.6-3 8-3s8 1.3 8 3-3.6 3-8 3-8-1.3-8-3zM4 6v12c0 1.7 3.6 3 8 3s8-1.3 8-3V6M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3" fill="none" stroke="currentColor" stroke-width="2"/></svg>
+                </span>
+                SQL
+              </summary>
+              <p>Writing queries to retrieve, filter and summarise information stored in databases.</p>
+            </details>
+            <details class="skill">
+              <summary>
+                <span class="skill-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="22" height="22"><path d="M12 3a9 9 0 1 0 9 9h-9zM15 3.5A9 9 0 0 1 20.5 9H15z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+                </span>
+                Data visualization
+              </summary>
+              <p>Turning numbers into clear charts and visuals that make patterns easy to see and explain.</p>
+            </details>
+            <details class="skill">
+              <summary>
+                <span class="skill-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="22" height="22"><path d="M3 8h18v12H3zM8 8V5h8v3M3 13h18" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+                </span>
+                Business-focused analysis
+              </summary>
+              <p>Connecting your analysis to real questions an organisation cares about, and turning findings into useful insights.</p>
+            </details>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PROGRAM 02: WEB DEVELOPMENT ============ -->
+    <section class="section program-detail program-detail-web" id="web-development" aria-labelledby="wd-title">
+      <div class="container program-detail-grid">
+        <div class="program-detail-intro">
+          <span class="program-label">Program 02</span>
+          <div class="program-detail-heading">
+            <span class="program-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="28" height="28"><path d="M8 7l-5 5 5 5M16 7l5 5-5 5M14 4l-4 16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </span>
+            <h2 id="wd-title">Web Development</h2>
+          </div>
+          <p class="program-focus">Focus: designing and building websites and web applications</p>
+          <p>
+            This program introduces you to practical website development. You learn how web pages are
+            structured, styled and made interactive, how developers manage their code, and how to bring
+            it all together into working web projects.
+          </p>
+          <div class="program-actions">
+            <a href="https://forms.gle/8EbdSy5ttGfLZfjv5" class="btn btn-primary" target="_blank" rel="noopener noreferrer">
+              Apply for TechBridge Internship <span class="sr-only">(opens in a new tab)</span>
+            </a>
+            <a href="#compare" class="text-link">Compare programs <span aria-hidden="true">→</span></a>
+          </div>
+        </div>
+
+        <div class="skills">
+          <h3 class="skills-title">Skills you'll develop <span>Tap a skill to learn more</span></h3>
+          <div class="skill-list">
+            <details class="skill">
+              <summary>
+                <span class="skill-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="22" height="22"><path d="M5 3h14l-1.5 16L12 21l-5.5-2zM8.5 8h7l-.6 7-2.9 1-2.9-1" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+                </span>
+                HTML
+              </summary>
+              <p>Writing the structure and content of web pages using meaningful, well-organised markup.</p>
+            </details>
+            <details class="skill">
+              <summary>
+                <span class="skill-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="22" height="22"><path d="M12 3a9 9 0 1 0 0 18c1 0 1.5-.8 1.5-1.5 0-1.5-1.5-1.5-1.5-3S13 14 14.5 14H17a4 4 0 0 0 4-4c0-3.9-4-7-9-7z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><circle cx="7.5" cy="11" r="1.2" fill="currentColor"/><circle cx="11" cy="7" r="1.2" fill="currentColor"/><circle cx="15.5" cy="8" r="1.2" fill="currentColor"/></svg>
+                </span>
+                CSS
+              </summary>
+              <p>Styling pages with colours, typography and layouts that look good and adapt to every screen size.</p>
+            </details>
+            <details class="skill">
+              <summary>
+                <span class="skill-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="22" height="22"><path d="M13 2L4 14h7l-1 8 9-12h-7z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+                </span>
+                JavaScript
+              </summary>
+              <p>Adding interactivity and behaviour so websites respond to what users do.</p>
+            </details>
+            <details class="skill">
+              <summary>
+                <span class="skill-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="22" height="22"><circle cx="6" cy="5" r="2.5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="6" cy="19" r="2.5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="18" cy="8" r="2.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M6 7.5v9M18 10.5c0 4-6 3-11 6.5" fill="none" stroke="currentColor" stroke-width="2"/></svg>
+                </span>
+                Git/GitHub
+              </summary>
+              <p>Tracking changes to your code, working safely with versions, and sharing projects online.</p>
+            </details>
+            <details class="skill">
+              <summary>
+                <span class="skill-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="22" height="22"><path d="M3 5h18v14H3zM3 9h18M7 13h6M7 16h4" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/></svg>
+                </span>
+                Building web projects
+              </summary>
+              <p>Combining your skills to plan and build complete, working web projects from start to finish.</p>
+            </details>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ COMPARISON ============ -->
+    <section class="section section-dark" id="compare">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow eyebrow-light">Side by side</p>
+          <h2>Compare the programs</h2>
+          <p>See how the two tracks differ so you can choose the one that fits you.</p>
+        </div>
+
+        <div class="table-wrap">
+          <table class="compare-table">
+            <caption class="sr-only">Comparison of the Data Analytics and Web Development programs</caption>
+            <thead>
+              <tr>
+                <th scope="col"><span class="sr-only">Aspect</span></th>
+                <th scope="col" class="col-data">Data Analytics</th>
+                <th scope="col" class="col-web">Web Development</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row">Main focus</th>
+                <td data-label="Data Analytics">Working with data and extracting insights</td>
+                <td data-label="Web Development">Designing and building websites and web applications</td>
+              </tr>
+              <tr>
+                <th scope="row">You'll mostly work with</th>
+                <td data-label="Data Analytics">Datasets, spreadsheets, databases and charts</td>
+                <td data-label="Web Development">Code, web pages, browsers and code repositories</td>
+              </tr>
+              <tr>
+                <th scope="row">Key skills</th>
+                <td data-label="Data Analytics">Spreadsheet analysis, data cleaning, SQL, data visualization, business-focused analysis</td>
+                <td data-label="Web Development">HTML, CSS, JavaScript, Git/GitHub, building web projects</td>
+              </tr>
+              <tr>
+                <th scope="row">The question you answer</th>
+                <td data-label="Data Analytics">"What is this data telling us?"</td>
+                <td data-label="Web Development">"How do we build this for the web?"</td>
+              </tr>
+              <tr>
+                <th scope="row">What you produce</th>
+                <td data-label="Data Analytics">Clean data, analysis and clear visual insights</td>
+                <td data-label="Web Development">Websites and working web projects</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ WHICH PROGRAM IS RIGHT FOR YOU ============ -->
+    <section class="section" id="choose">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Finding your fit</p>
+          <h2>Which program is right for you?</h2>
+        </div>
+
+        <div class="choose-grid">
+          <div class="choose-card choose-data">
+            <h3>Choose Data Analytics if you…</h3>
+            <ul class="check-list">
+              <li>Enjoy numbers, patterns and solving puzzles</li>
+              <li>Like asking "why?" and finding evidence for answers</li>
+              <li>Want to help people make better decisions with data</li>
+            </ul>
+            <a href="#data-analytics" class="text-link">Revisit Data Analytics <span aria-hidden="true">↑</span></a>
+          </div>
+          <div class="choose-card choose-web">
+            <h3>Choose Web Development if you…</h3>
+            <ul class="check-list">
+              <li>Enjoy building things and seeing them come to life</li>
+              <li>Like combining logic with visual design</li>
+              <li>Want to create websites people can use</li>
+            </ul>
+            <a href="#web-development" class="text-link">Revisit Web Development <span aria-hidden="true">↑</span></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ APPLY CTA ============ -->
+    <section id="apply" class="section cta-section">
+      <div class="container">
+        <div class="cta-box">
+          <div>
+            <p class="eyebrow eyebrow-light">Next step</p>
+            <h2>Found your track? Apply today.</h2>
+            <p>Put your skills into practice through the TechBridge 30-Day Practical Internship. Successful participants who perform well may receive a recommendation letter.</p>
+          </div>
+          <div class="cta-actions">
+            <a href="https://forms.gle/8EbdSy5ttGfLZfjv5" class="btn btn-primary btn-lg" target="_blank" rel="noopener noreferrer">
+              Apply for TechBridge Internship
+              <span class="sr-only">(opens in a new tab)</span>
+            </a>
+            <a href="index.html" class="btn btn-ghost">← Back to homepage</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER (same as homepage) ============ -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="brand brand-footer">
+          <img src="images/techbridge-logo.svg" alt="TechBridge logo" width="40" height="40">
+          <span class="brand-text">
+            <span class="brand-name">TechBridge</span>
+            <span class="brand-sub">by Baselink Services Limited</span>
+          </span>
+        </a>
+        <p class="footer-tagline">Bridging Learning to Real-World Experience</p>
+      </div>
+
+      <div>
+        <h3 class="footer-title">Explore</h3>
+        <ul class="footer-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="index.html#about">About</a></li>
+          <li><a href="programs.html">Programs</a></li>
+          <li><a href="index.html#internship">Internship</a></li>
+          <li><a href="#apply">Apply</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h3 class="footer-title">Programs</h3>
+        <ul class="footer-links">
+          <li><a href="#data-analytics">Data Analytics</a></li>
+          <li><a href="#web-development">Web Development</a></li>
+          <li><a href="index.html#internship">30-Day Practical Internship</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h3 class="footer-title">Contact</h3>
+        <ul class="footer-links">
+          <li><a href="mailto:techbridgebaslink@gmail.com">techbridgebaslink@gmail.com</a></li>
+          <li><a href="https://www.linkedin.com/company/techbridge-services/" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+          <li><a href="https://www.facebook.com/p/Baselink-Services-100066771475783/" target="_blank" rel="noopener noreferrer">Facebook (Baselink Services)</a></li>
+          <li><a href="https://chat.whatsapp.com/FqpBvYS4oaK32cXDxc8JIS" target="_blank" rel="noopener noreferrer">WhatsApp Community</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>&copy; 2026 TechBridge by Baselink Services Limited. All rights reserved.</p>
+      <a href="#main" class="back-top">Back to top <span aria-hidden="true">↑</span></a>
+    </div>
+  </footer>
+</body>
+</html>
